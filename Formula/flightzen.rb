@@ -1,28 +1,28 @@
 class Flightzen < Formula
   desc "Spacecraft packet dictionaries as code: lint, decode, diff and explain CCSDS packets"
   homepage "https://github.com/kaalZ-aerospace/flightzen"
-  version "0.2.0"
+  version "0.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.0/flightzen-aarch64-apple-darwin.tar.gz"
-      sha256 "aa58b5968f4e1b60222d427ff9ba50e8259d4d14b16c3b85f1af42cb236ff82e"
+      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.1/flightzen-aarch64-apple-darwin.tar.gz"
+      sha256 "9f6229fb8b7b49280ad772236cd655cda269feebf3007c5c91b9100db75c9ebb"
     end
     on_intel do
-      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.0/flightzen-x86_64-apple-darwin.tar.gz"
-      sha256 "c3e210116a92201f088a131f37c0fa348e53ddd1f713ec2d94249041e6b19e39"
+      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.1/flightzen-x86_64-apple-darwin.tar.gz"
+      sha256 "d64847a85e41de068fceb9e01c1c47c340cf8e1ca40e80ddb8571871987b8957"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.0/flightzen-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3144f55934ef26675211456963d7d0b437c0066216fd9d74d15bc3363099bb0e"
+      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.1/flightzen-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d2efbbfb72ab70a0f3678dbfd8405ba59fd7abff71f431db81bcd9a0509cfa15"
     end
     on_intel do
-      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.0/flightzen-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "65f0e9198e90756096583dc9728444c3ae01ce3719b68fff25aa83d5c4b89ad3"
+      url "https://github.com/kaalZ-aerospace/flightzen/releases/download/v0.2.1/flightzen-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7e185ba40cc043c97734a2821bcf70f31379b98d798c704c2be59cf974f14c67"
     end
   end
 
